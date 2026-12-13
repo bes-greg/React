@@ -1,23 +1,31 @@
-import { useState } from "react";
 import "./header.css";
 
-function Header() {
-  const [count, setCount] = useState(0);
-
+function Header({ user, onOpenLogin, onOpenRegister, onLogout }) {
+  console.log("Contenu exact de user :", user);
   return (
-    <>
-      <header>
-        <div class="left">Culture Express</div>
-        <div class="right">
-          <a class="nav" href="account/login.php">
-            Se connecter
-          </a>
-          <a class="nav" href="account/register.php">
-            S'inscrire
-          </a>
-        </div>
-      </header>
-    </>
+    <header>
+      <div className="left">Culture Express</div>
+
+      <div className="right">
+        {user ? (
+          <>
+            <span className="nav">Connecté : {user.name ?? user.email}</span>
+            <button type="button" className="nav" onClick={onLogout}>
+              Déconnexion
+            </button>
+          </>
+        ) : (
+          <>
+            <button type="button" className="nav" onClick={onOpenLogin}>
+              Se connecter
+            </button>
+            <button type="button" className="nav" onClick={onOpenRegister}>
+              S&apos;inscrire
+            </button>
+          </>
+        )}
+      </div>
+    </header>
   );
 }
 
