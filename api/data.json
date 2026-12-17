@@ -1,0 +1,2946 @@
+{
+  "sujets": [
+    {
+      "id": 1,
+      "nom": "One Piece"
+    },
+    {
+      "id": 2,
+      "nom": "Le Débarquement de Normandie"
+    },
+    {
+      "id": 3,
+      "nom": "Le Mont Fuji"
+    },
+    {
+      "id": 4,
+      "nom": "La relativité d'Einstein"
+    },
+    {
+      "id": 5,
+      "nom": "Michael Jackson"
+    },
+    {
+      "id": 6,
+      "nom": "Inception"
+    },
+    {
+      "id": 7,
+      "nom": "Les pyramides de Gizeh"
+    },
+    {
+      "id": 8,
+      "nom": "Les Jeux Olympiques de Paris 2024"
+    },
+    {
+      "id": 9,
+      "nom": "Léonard de Vinci"
+    },
+    {
+      "id": 10,
+      "nom": "Venise"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "sujet_id": 1,
+      "question": "Qui est l'auteur du manga One Piece ?",
+      "explication": "Eiichiro Oda écrit et dessine One Piece depuis 1997 dans le Weekly Shōnen Jump.",
+      "ordre": 1,
+      "reponses": [
+        {
+          "id": 1,
+          "texte": "Eiichiro Oda",
+          "est_correcte": 1
+        },
+        {
+          "id": 2,
+          "texte": "Akira Toriyama",
+          "est_correcte": 0
+        },
+        {
+          "id": 3,
+          "texte": "Masashi Kishimoto",
+          "est_correcte": 0
+        },
+        {
+          "id": 4,
+          "texte": "Hirohiko Araki",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "sujet_id": 1,
+      "question": "En quelle année la prépublication du manga One Piece a-t-elle débuté ?",
+      "explication": "Le premier chapitre est paru le 22 juillet 1997 dans le Weekly Shōnen Jump.",
+      "ordre": 2,
+      "reponses": [
+        {
+          "id": 5,
+          "texte": "1997",
+          "est_correcte": 1
+        },
+        {
+          "id": 6,
+          "texte": "1999",
+          "est_correcte": 0
+        },
+        {
+          "id": 7,
+          "texte": "2001",
+          "est_correcte": 0
+        },
+        {
+          "id": 8,
+          "texte": "1995",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "sujet_id": 1,
+      "question": "Quel est le nom complet du protagoniste principal de One Piece ?",
+      "explication": "Monkey D. Luffy est le capitaine de l'équipage au Chapeau de Paille.",
+      "ordre": 3,
+      "reponses": [
+        {
+          "id": 9,
+          "texte": "Monkey D. Luffy",
+          "est_correcte": 1
+        },
+        {
+          "id": 10,
+          "texte": "Portgas D. Ace",
+          "est_correcte": 0
+        },
+        {
+          "id": 11,
+          "texte": "Monkey D. Garp",
+          "est_correcte": 0
+        },
+        {
+          "id": 12,
+          "texte": "Gol D. Roger",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "sujet_id": 1,
+      "question": "Quel pirate légendaire, exécuté, a lancé la grande ère de la piraterie en révélant l'existence de son trésor ?",
+      "explication": "Gol D. Roger, le Roi des Pirates, fut exécuté à Loguetown ; ses dernières paroles lancèrent la chasse au trésor One Piece.",
+      "ordre": 4,
+      "reponses": [
+        {
+          "id": 13,
+          "texte": "Gol D. Roger",
+          "est_correcte": 1
+        },
+        {
+          "id": 14,
+          "texte": "Edward Newgate (Barbe Blanche)",
+          "est_correcte": 0
+        },
+        {
+          "id": 15,
+          "texte": "Shanks le Roux",
+          "est_correcte": 0
+        },
+        {
+          "id": 16,
+          "texte": "Monkey D. Dragon",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "sujet_id": 1,
+      "question": "Comment s'appelle le premier navire de l'équipage de Luffy ?",
+      "explication": "Le Vogue Merry (Going Merry en version originale), offert par Kaya, fut le premier navire de l'équipage avant d'être remplacé par le Thousand Sunny.",
+      "ordre": 5,
+      "reponses": [
+        {
+          "id": 17,
+          "texte": "Le Vogue Merry",
+          "est_correcte": 1
+        },
+        {
+          "id": 18,
+          "texte": "Le Thousand Sunny",
+          "est_correcte": 0
+        },
+        {
+          "id": 19,
+          "texte": "Le Red Force",
+          "est_correcte": 0
+        },
+        {
+          "id": 20,
+          "texte": "Le Baratie",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sujet_id": 1,
+      "question": "Quel fruit du démon Luffy a-t-il mangé, qui lui donne son corps élastique ?",
+      "explication": "Luffy a mangé le Gomu Gomu no Mi, le fruit du caoutchoutier, qui a transformé son corps en caoutchouc.",
+      "ordre": 6,
+      "reponses": [
+        {
+          "id": 21,
+          "texte": "Le Fruit du caoutchoutier (Gomu Gomu no Mi)",
+          "est_correcte": 1
+        },
+        {
+          "id": 22,
+          "texte": "Le Fruit de l'obscurité (Yami Yami no Mi)",
+          "est_correcte": 0
+        },
+        {
+          "id": 23,
+          "texte": "Le Fruit du feu (Mera Mera no Mi)",
+          "est_correcte": 0
+        },
+        {
+          "id": 24,
+          "texte": "Le Fruit des barrières (Bari Bari no Mi)",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sujet_id": 1,
+      "question": "Quel est le nom du sabreur de l'équipage de Luffy, premier à le rejoindre ?",
+      "explication": "Roronoa Zoro, sabreur utilisant le style à trois sabres (Santoryu), fut le premier membre recruté par Luffy.",
+      "ordre": 7,
+      "reponses": [
+        {
+          "id": 25,
+          "texte": "Roronoa Zoro",
+          "est_correcte": 1
+        },
+        {
+          "id": 26,
+          "texte": "Vinsmoke Sanji",
+          "est_correcte": 0
+        },
+        {
+          "id": 27,
+          "texte": "Usopp",
+          "est_correcte": 0
+        },
+        {
+          "id": 28,
+          "texte": "Brook",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "sujet_id": 1,
+      "question": "Quel est le nom du cuisinier de l'équipage au Chapeau de Paille ?",
+      "explication": "Sanji, cuisinier du Baratie avant de rejoindre Luffy, utilise un style de combat basé sur les coups de pied.",
+      "ordre": 8,
+      "reponses": [
+        {
+          "id": 29,
+          "texte": "Sanji",
+          "est_correcte": 1
+        },
+        {
+          "id": 30,
+          "texte": "Franky",
+          "est_correcte": 0
+        },
+        {
+          "id": 31,
+          "texte": "Jinbe",
+          "est_correcte": 0
+        },
+        {
+          "id": 32,
+          "texte": "Tony Tony Chopper",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "sujet_id": 1,
+      "question": "Comment surnomme-t-on l'équipage de Luffy ?",
+      "explication": "L'équipage est appelé « Chapeau de Paille » (Mugiwara no Ichimi) en référence au chapeau de Luffy, légué par Shanks.",
+      "ordre": 9,
+      "reponses": [
+        {
+          "id": 33,
+          "texte": "L'équipage au Chapeau de Paille",
+          "est_correcte": 1
+        },
+        {
+          "id": 34,
+          "texte": "L'équipage de Barbe Blanche",
+          "est_correcte": 0
+        },
+        {
+          "id": 35,
+          "texte": "Les Pirates du Soleil",
+          "est_correcte": 0
+        },
+        {
+          "id": 36,
+          "texte": "L'Armée révolutionnaire",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sujet_id": 1,
+      "question": "Quel est le nom du trésor que Luffy cherche pour devenir le Roi des Pirates ?",
+      "explication": "Le One Piece est le trésor légendaire laissé par Gol D. Roger dans le monde ; celui qui le trouvera sera couronné Roi des Pirates.",
+      "ordre": 10,
+      "reponses": [
+        {
+          "id": 37,
+          "texte": "One Piece",
+          "est_correcte": 1
+        },
+        {
+          "id": 38,
+          "texte": "Le Rio Poneglyph",
+          "est_correcte": 0
+        },
+        {
+          "id": 39,
+          "texte": "Le One Gold",
+          "est_correcte": 0
+        },
+        {
+          "id": 40,
+          "texte": "Le Trésor d'Adam",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sujet_id": 2,
+      "question": "À quelle date a eu lieu le Débarquement de Normandie (Jour J) ?",
+      "explication": "Le Jour J (D-Day) a eu lieu le 6 juin 1944, après un report dû au mauvais temps.",
+      "ordre": 11,
+      "reponses": [
+        {
+          "id": 41,
+          "texte": "Le 6 juin 1944",
+          "est_correcte": 1
+        },
+        {
+          "id": 42,
+          "texte": "Le 6 juin 1943",
+          "est_correcte": 0
+        },
+        {
+          "id": 43,
+          "texte": "Le 8 mai 1945",
+          "est_correcte": 0
+        },
+        {
+          "id": 44,
+          "texte": "Le 1er septembre 1944",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sujet_id": 2,
+      "question": "Quel était le nom de code de l'opération alliée du débarquement en Normandie ?",
+      "explication": "L'opération Overlord désignait l'ensemble de la campagne de débarquement en Normandie ; la phase d'assaut initial portait le nom de code Neptune.",
+      "ordre": 12,
+      "reponses": [
+        {
+          "id": 45,
+          "texte": "Opération Overlord",
+          "est_correcte": 1
+        },
+        {
+          "id": 46,
+          "texte": "Opération Barbarossa",
+          "est_correcte": 0
+        },
+        {
+          "id": 47,
+          "texte": "Opération Bagration",
+          "est_correcte": 0
+        },
+        {
+          "id": 48,
+          "texte": "Opération Torch",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sujet_id": 2,
+      "question": "Combien de plages ont été utilisées pour le débarquement allié ?",
+      "explication": "Cinq plages : Utah, Omaha, Gold, Juno et Sword.",
+      "ordre": 13,
+      "reponses": [
+        {
+          "id": 49,
+          "texte": "5",
+          "est_correcte": 1
+        },
+        {
+          "id": 50,
+          "texte": "3",
+          "est_correcte": 0
+        },
+        {
+          "id": 51,
+          "texte": "4",
+          "est_correcte": 0
+        },
+        {
+          "id": 52,
+          "texte": "6",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sujet_id": 2,
+      "question": "Quel général américain commandait les forces alliées lors du Débarquement ?",
+      "explication": "Le général Dwight D. Eisenhower, commandant suprême des forces alliées (SHAEF), prit la décision de lancer l'opération le 6 juin.",
+      "ordre": 14,
+      "reponses": [
+        {
+          "id": 53,
+          "texte": "Dwight D. Eisenhower",
+          "est_correcte": 1
+        },
+        {
+          "id": 54,
+          "texte": "George S. Patton",
+          "est_correcte": 0
+        },
+        {
+          "id": 55,
+          "texte": "Bernard Montgomery",
+          "est_correcte": 0
+        },
+        {
+          "id": 56,
+          "texte": "Charles de Gaulle",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sujet_id": 2,
+      "question": "Dans quel bras de mer les troupes alliées ont-elles traversé pour atteindre la Normandie ?",
+      "explication": "La flotte d'invasion traversa la Manche depuis le sud de l'Angleterre jusqu'aux côtes normandes.",
+      "ordre": 15,
+      "reponses": [
+        {
+          "id": 57,
+          "texte": "La Manche",
+          "est_correcte": 1
+        },
+        {
+          "id": 58,
+          "texte": "L'océan Atlantique",
+          "est_correcte": 0
+        },
+        {
+          "id": 59,
+          "texte": "La mer du Nord",
+          "est_correcte": 0
+        },
+        {
+          "id": 60,
+          "texte": "La mer Baltique",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sujet_id": 2,
+      "question": "Quel maréchal allemand, surnommé le « Renard du désert », était chargé de la défense du mur de l'Atlantique ?",
+      "explication": "Erwin Rommel supervisait les défenses du mur de l'Atlantique en 1944 ; il croyait que la bataille se jouerait le jour même du débarquement.",
+      "ordre": 16,
+      "reponses": [
+        {
+          "id": 61,
+          "texte": "Erwin Rommel",
+          "est_correcte": 1
+        },
+        {
+          "id": 62,
+          "texte": "Hermann Göring",
+          "est_correcte": 0
+        },
+        {
+          "id": 63,
+          "texte": "Heinrich Himmler",
+          "est_correcte": 0
+        },
+        {
+          "id": 64,
+          "texte": "Gerd von Rundstedt",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sujet_id": 2,
+      "question": "Quelle plage, la plus meurtrière pour les troupes américaines, a été surnommée « Omaha la sanglante » ?",
+      "explication": "Omaha Beach fut la plage où les pertes américaines furent les plus lourdes, environ 2 000 victimes.",
+      "ordre": 17,
+      "reponses": [
+        {
+          "id": 65,
+          "texte": "Omaha Beach",
+          "est_correcte": 1
+        },
+        {
+          "id": 66,
+          "texte": "Utah Beach",
+          "est_correcte": 0
+        },
+        {
+          "id": 67,
+          "texte": "Gold Beach",
+          "est_correcte": 0
+        },
+        {
+          "id": 68,
+          "texte": "Sword Beach",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sujet_id": 2,
+      "question": "Quelle opération de désinformation alliée a trompé les Allemands sur le lieu réel du débarquement ?",
+      "explication": "L'opération Fortitude fit croire aux Allemands que le débarquement aurait lieu au Pas-de-Calais, via une fausse armée sous le commandement de Patton.",
+      "ordre": 18,
+      "reponses": [
+        {
+          "id": 69,
+          "texte": "Opération Fortitude",
+          "est_correcte": 1
+        },
+        {
+          "id": 70,
+          "texte": "Opération Torch",
+          "est_correcte": 0
+        },
+        {
+          "id": 71,
+          "texte": "Opération Husky",
+          "est_correcte": 0
+        },
+        {
+          "id": 72,
+          "texte": "Opération Seelöwe",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sujet_id": 2,
+      "question": "Quel pays allié, outre les États-Unis et le Royaume-Uni, débarqua sur la plage de Juno ?",
+      "explication": "La 3e division d'infanterie canadienne débarqua sur Juno Beach le 6 juin 1944.",
+      "ordre": 19,
+      "reponses": [
+        {
+          "id": 73,
+          "texte": "Le Canada",
+          "est_correcte": 1
+        },
+        {
+          "id": 74,
+          "texte": "L'Australie",
+          "est_correcte": 0
+        },
+        {
+          "id": 75,
+          "texte": "La Belgique",
+          "est_correcte": 0
+        },
+        {
+          "id": 76,
+          "texte": "La Pologne",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sujet_id": 2,
+      "question": "Quel message radio célèbre, diffusé par la BBC, annonçait aux Résistants français que le débarquement était imminent ?",
+      "explication": "Le vers de Verlaine « Les sanglots longs des violons de l'automne », diffusé par la BBC, était le signal annonçant le débarquement aux réseaux de la Résistance.",
+      "ordre": 20,
+      "reponses": [
+        {
+          "id": 77,
+          "texte": "« Les sanglots longs des violons de l'automne » (Verlaine)",
+          "est_correcte": 1
+        },
+        {
+          "id": 78,
+          "texte": "L'appel du 18 juin du général de Gaulle",
+          "est_correcte": 0
+        },
+        {
+          "id": 79,
+          "texte": "Le chant des partisans",
+          "est_correcte": 0
+        },
+        {
+          "id": 80,
+          "texte": "« Ici Londres, les Français parlent aux Français »",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sujet_id": 3,
+      "question": "Quelle est l'altitude du Mont Fuji ?",
+      "explication": "Le Mont Fuji culmine à 3 776 mètres, ce qui en fait le point le plus haut du Japon.",
+      "ordre": 21,
+      "reponses": [
+        {
+          "id": 81,
+          "texte": "3 776 mètres",
+          "est_correcte": 1
+        },
+        {
+          "id": 82,
+          "texte": "3 193 mètres",
+          "est_correcte": 0
+        },
+        {
+          "id": 83,
+          "texte": "2 568 mètres",
+          "est_correcte": 0
+        },
+        {
+          "id": 84,
+          "texte": "4 211 mètres",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sujet_id": 3,
+      "question": "Quel type de volcan est le Mont Fuji ?",
+      "explication": "Le Mont Fuji est un stratovolcan actif, formé par l'empilement de couches de lave et de cendres.",
+      "ordre": 22,
+      "reponses": [
+        {
+          "id": 85,
+          "texte": "Un stratovolcan actif",
+          "est_correcte": 1
+        },
+        {
+          "id": 86,
+          "texte": "Un volcan bouclier éteint",
+          "est_correcte": 0
+        },
+        {
+          "id": 87,
+          "texte": "Une caldeira sous-marine",
+          "est_correcte": 0
+        },
+        {
+          "id": 88,
+          "texte": "Un supervolcan en sommeil",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sujet_id": 3,
+      "question": "En quelle année a eu lieu la dernière éruption du Mont Fuji ?",
+      "explication": "La dernière éruption, dite « éruption de l'ère Hōei », a eu lieu en 1707 ; les cendres retombèrent jusqu'à Edo, la capitale de l'époque.",
+      "ordre": 23,
+      "reponses": [
+        {
+          "id": 89,
+          "texte": "1707",
+          "est_correcte": 1
+        },
+        {
+          "id": 90,
+          "texte": "1868",
+          "est_correcte": 0
+        },
+        {
+          "id": 91,
+          "texte": "1923",
+          "est_correcte": 0
+        },
+        {
+          "id": 92,
+          "texte": "1600",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sujet_id": 3,
+      "question": "Sur quelle île japonaise se trouve le Mont Fuji ?",
+      "explication": "Le Mont Fuji se situe sur l'île de Honshu, l'île principale du Japon, entre les préfectures de Shizuoka et Yamanashi.",
+      "ordre": 24,
+      "reponses": [
+        {
+          "id": 93,
+          "texte": "Honshu",
+          "est_correcte": 1
+        },
+        {
+          "id": 94,
+          "texte": "Hokkaido",
+          "est_correcte": 0
+        },
+        {
+          "id": 95,
+          "texte": "Kyushu",
+          "est_correcte": 0
+        },
+        {
+          "id": 96,
+          "texte": "Shikoku",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sujet_id": 3,
+      "question": "Quel artiste japonais a réalisé la célèbre estampe « La Grande Vague de Kanagawa » représentant le Mont Fuji ?",
+      "explication": "Hokusai a peint « La Grande Vague de Kanagawa », la plus célèbre des « Trente-six vues du Mont Fuji » (vers 1831).",
+      "ordre": 25,
+      "reponses": [
+        {
+          "id": 97,
+          "texte": "Hokusai",
+          "est_correcte": 1
+        },
+        {
+          "id": 98,
+          "texte": "Hiroshige",
+          "est_correcte": 0
+        },
+        {
+          "id": 99,
+          "texte": "Utamaro",
+          "est_correcte": 0
+        },
+        {
+          "id": 100,
+          "texte": "Sharaku",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sujet_id": 3,
+      "question": "En quelle année le Mont Fuji a-t-il été inscrit au patrimoine mondial de l'UNESCO ?",
+      "explication": "Le Mont Fuji, en tant que « lieu sacré et source d'inspiration artistique », a été classé au patrimoine mondial de l'UNESCO en 2013.",
+      "ordre": 26,
+      "reponses": [
+        {
+          "id": 101,
+          "texte": "2013",
+          "est_correcte": 1
+        },
+        {
+          "id": 102,
+          "texte": "2001",
+          "est_correcte": 0
+        },
+        {
+          "id": 103,
+          "texte": "2008",
+          "est_correcte": 0
+        },
+        {
+          "id": 104,
+          "texte": "2019",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sujet_id": 3,
+      "question": "Quelle religion pratique des pèlerinages traditionnels au sommet du Mont Fuji ?",
+      "explication": "Le Mont Fuji est une montagne sacrée du shintoïsme ; des pèlerinages (Fuji-kō) y sont organisés depuis des siècles.",
+      "ordre": 27,
+      "reponses": [
+        {
+          "id": 105,
+          "texte": "Le shintoïsme",
+          "est_correcte": 1
+        },
+        {
+          "id": 106,
+          "texte": "Le bouddhisme",
+          "est_correcte": 0
+        },
+        {
+          "id": 107,
+          "texte": "Le taoïsme",
+          "est_correcte": 0
+        },
+        {
+          "id": 108,
+          "texte": "Le confucianisme",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sujet_id": 3,
+      "question": "Pendant quelle saison la quasi-totalité des ascensions du Mont Fuji ont-elles lieu ?",
+      "explication": "La saison d'ascension officielle s'étend de début juillet à début septembre, lorsque les refuges et les sentiers sont ouverts.",
+      "ordre": 28,
+      "reponses": [
+        {
+          "id": 109,
+          "texte": "L'été",
+          "est_correcte": 1
+        },
+        {
+          "id": 110,
+          "texte": "L'hiver",
+          "est_correcte": 0
+        },
+        {
+          "id": 111,
+          "texte": "Le printemps",
+          "est_correcte": 0
+        },
+        {
+          "id": 112,
+          "texte": "L'automne",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sujet_id": 3,
+      "question": "Combien de stations (relais) compte l'ascension classique du Mont Fuji par les sentiers principaux ?",
+      "explication": "L'ascension est jalonnée de dix « stations » ; la 5e station, accessible en voiture, est le point de départ habituel des randonneurs.",
+      "ordre": 29,
+      "reponses": [
+        {
+          "id": 113,
+          "texte": "10",
+          "est_correcte": 1
+        },
+        {
+          "id": 114,
+          "texte": "5",
+          "est_correcte": 0
+        },
+        {
+          "id": 115,
+          "texte": "12",
+          "est_correcte": 0
+        },
+        {
+          "id": 116,
+          "texte": "20",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "sujet_id": 3,
+      "question": "Quelle grande agglomération japonaise, située à environ 100 km, est visible par temps clair depuis le Mont Fuji ?",
+      "explication": "Tokyo se trouve à environ 100 km au nord-est du Mont Fuji.",
+      "ordre": 30,
+      "reponses": [
+        {
+          "id": 117,
+          "texte": "Tokyo",
+          "est_correcte": 1
+        },
+        {
+          "id": 118,
+          "texte": "Osaka",
+          "est_correcte": 0
+        },
+        {
+          "id": 119,
+          "texte": "Kyoto",
+          "est_correcte": 0
+        },
+        {
+          "id": 120,
+          "texte": "Nagoya",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "sujet_id": 4,
+      "question": "En quelle année Einstein a-t-il publié sa théorie de la relativité restreinte ?",
+      "explication": "1905 est l'« année miraculeuse » d'Einstein : il y publia la relativité restreinte, l'effet photoélectrique et le mouvement brownien.",
+      "ordre": 31,
+      "reponses": [
+        {
+          "id": 121,
+          "texte": "1905",
+          "est_correcte": 1
+        },
+        {
+          "id": 122,
+          "texte": "1915",
+          "est_correcte": 0
+        },
+        {
+          "id": 123,
+          "texte": "1899",
+          "est_correcte": 0
+        },
+        {
+          "id": 124,
+          "texte": "1921",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "sujet_id": 4,
+      "question": "Quelle célèbre équation d'Einstein exprime l'équivalence entre la masse et l'énergie ?",
+      "explication": "E = mc², issue de la relativité restreinte, montre qu'une masse peut être convertie en une énorme quantité d'énergie.",
+      "ordre": 32,
+      "reponses": [
+        {
+          "id": 125,
+          "texte": "E = mc²",
+          "est_correcte": 1
+        },
+        {
+          "id": 126,
+          "texte": "F = ma",
+          "est_correcte": 0
+        },
+        {
+          "id": 127,
+          "texte": "E = hν",
+          "est_correcte": 0
+        },
+        {
+          "id": 128,
+          "texte": "PV = nRT",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "sujet_id": 4,
+      "question": "En quelle année Einstein a-t-il publié la relativité générale ?",
+      "explication": "La relativité générale, qui décrit la gravitation comme une courbure de l'espace-temps, fut publiée en 1915.",
+      "ordre": 33,
+      "reponses": [
+        {
+          "id": 129,
+          "texte": "1915",
+          "est_correcte": 1
+        },
+        {
+          "id": 130,
+          "texte": "1905",
+          "est_correcte": 0
+        },
+        {
+          "id": 131,
+          "texte": "1919",
+          "est_correcte": 0
+        },
+        {
+          "id": 132,
+          "texte": "1935",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "sujet_id": 4,
+      "question": "Quelle grandeur physique est la vitesse limite absolue dans l'univers selon la relativité restreinte ?",
+      "explication": "Rien ne peut dépasser la vitesse de la lumière dans le vide, soit exactement 299 792 458 mètres par seconde.",
+      "ordre": 34,
+      "reponses": [
+        {
+          "id": 133,
+          "texte": "La vitesse de la lumière",
+          "est_correcte": 1
+        },
+        {
+          "id": 134,
+          "texte": "La vitesse du son",
+          "est_correcte": 0
+        },
+        {
+          "id": 135,
+          "texte": "La vitesse de libération",
+          "est_correcte": 0
+        },
+        {
+          "id": 136,
+          "texte": "La vitesse des neutrinos",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "sujet_id": 4,
+      "question": "Selon la relativité générale, qu'est-ce qui courbe l'espace-temps ?",
+      "explication": "La masse et l'énergie courbent la géométrie de l'espace-temps ; cette courbure est ce que nous percevons comme la gravité.",
+      "ordre": 35,
+      "reponses": [
+        {
+          "id": 137,
+          "texte": "La masse et l'énergie",
+          "est_correcte": 1
+        },
+        {
+          "id": 138,
+          "texte": "Le temps seul",
+          "est_correcte": 0
+        },
+        {
+          "id": 139,
+          "texte": "La lumière seule",
+          "est_correcte": 0
+        },
+        {
+          "id": 140,
+          "texte": "Le vide quantique",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "sujet_id": 4,
+      "question": "Quel phénomène, vérifié par des horloges atomiques en avion, montre qu'un objet en mouvement rapide vieillit plus lentement ?",
+      "explication": "La dilatation du temps prédit que le temps s'écoule plus lentement pour un objet en mouvement rapide, ce qui fut mesuré notamment par l'expérience de Hafele-Keating (1971).",
+      "ordre": 36,
+      "reponses": [
+        {
+          "id": 141,
+          "texte": "La dilatation du temps",
+          "est_correcte": 1
+        },
+        {
+          "id": 142,
+          "texte": "La contraction des longueurs",
+          "est_correcte": 0
+        },
+        {
+          "id": 143,
+          "texte": "L'effet Doppler",
+          "est_correcte": 0
+        },
+        {
+          "id": 144,
+          "texte": "L'effet tunnel",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "sujet_id": 4,
+      "question": "Quelle éclipse historique de 1919 a permis de confirmer la relativité générale en observant la déviation de la lumière stellaire ?",
+      "explication": "L'expédition menée par Arthur Eddington observa la déviation de la lumière des étoiles près du Soleil, confirmant la prédiction d'Einstein.",
+      "ordre": 37,
+      "reponses": [
+        {
+          "id": 145,
+          "texte": "L'éclipse totale de soleil du 29 mai 1919",
+          "est_correcte": 1
+        },
+        {
+          "id": 146,
+          "texte": "L'éclipse solaire de 1999",
+          "est_correcte": 0
+        },
+        {
+          "id": 147,
+          "texte": "L'éclipse lunaire de 1910",
+          "est_correcte": 0
+        },
+        {
+          "id": 148,
+          "texte": "L'éclipse annulaire de 1842",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "sujet_id": 4,
+      "question": "Quelle technologie du quotidien doit corriger ses horloges à cause des effets relativistes ?",
+      "explication": "Les satellites GPS subissent la dilatation du temps (vitesse et gravité) ; sans correction relativiste, la position serait faussée d'environ 10 km par jour.",
+      "ordre": 38,
+      "reponses": [
+        {
+          "id": 149,
+          "texte": "Le GPS",
+          "est_correcte": 1
+        },
+        {
+          "id": 150,
+          "texte": "Le WiFi",
+          "est_correcte": 0
+        },
+        {
+          "id": 151,
+          "texte": "Le Bluetooth",
+          "est_correcte": 0
+        },
+        {
+          "id": 152,
+          "texte": "Le NFC",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "sujet_id": 4,
+      "question": "Comment appelle-t-on le décalage de la lumière vers les longueurs d'onde plus longues quand elle s'échappe d'un champ gravitationnel ?",
+      "explication": "La lumière perd de l'énergie en s'échappant d'un champ de gravité : sa longueur d'onde s'allonge, un effet prédit par la relativité générale.",
+      "ordre": 39,
+      "reponses": [
+        {
+          "id": 153,
+          "texte": "Le décalage gravitationnel vers le rouge",
+          "est_correcte": 1
+        },
+        {
+          "id": 154,
+          "texte": "Le décalage vers le bleu",
+          "est_correcte": 0
+        },
+        {
+          "id": 155,
+          "texte": "L'effet Zeeman",
+          "est_correcte": 0
+        },
+        {
+          "id": 156,
+          "texte": "L'effet Doppler-Fizeau",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "sujet_id": 4,
+      "question": "Pour quel travail Einstein a-t-il reçu le prix Nobel de physique en 1921 ?",
+      "explication": "Einstein reçut le Nobel pour l'effet photoélectrique (publié en 1905), et non pour la théorie de la relativité, encore jugée controversée à l'époque.",
+      "ordre": 40,
+      "reponses": [
+        {
+          "id": 157,
+          "texte": "L'explication de l'effet photoélectrique",
+          "est_correcte": 1
+        },
+        {
+          "id": 158,
+          "texte": "La théorie de la relativité restreinte",
+          "est_correcte": 0
+        },
+        {
+          "id": 159,
+          "texte": "La théorie de la relativité générale",
+          "est_correcte": 0
+        },
+        {
+          "id": 160,
+          "texte": "L'étude du mouvement brownien",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "sujet_id": 5,
+      "question": "Quel groupe familial a lancé la carrière de Michael Jackson ?",
+      "explication": "Michael Jackson commença sa carrière dans les Jackson 5, groupe formé avec ses frères à Gary (Indiana).",
+      "ordre": 41,
+      "reponses": [
+        {
+          "id": 161,
+          "texte": "Les Jackson 5",
+          "est_correcte": 1
+        },
+        {
+          "id": 162,
+          "texte": "The Temptations",
+          "est_correcte": 0
+        },
+        {
+          "id": 163,
+          "texte": "New Edition",
+          "est_correcte": 0
+        },
+        {
+          "id": 164,
+          "texte": "The Beatles",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "sujet_id": 5,
+      "question": "En quelle année est sorti l'album « Thriller » ?",
+      "explication": "« Thriller » est sorti le 30 novembre 1982 ; il a dominé les classements pendant des mois et remporté un nombre record de Grammys.",
+      "ordre": 42,
+      "reponses": [
+        {
+          "id": 165,
+          "texte": "1982",
+          "est_correcte": 1
+        },
+        {
+          "id": 166,
+          "texte": "1979",
+          "est_correcte": 0
+        },
+        {
+          "id": 167,
+          "texte": "1987",
+          "est_correcte": 0
+        },
+        {
+          "id": 168,
+          "texte": "1991",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "sujet_id": 5,
+      "question": "Quel record « Thriller » détient-il dans l'histoire de la musique ?",
+      "explication": "Avec des estimations entre 66 et 70 millions d'exemplaires, « Thriller » est l'album le plus vendu de l'histoire.",
+      "ordre": 43,
+      "reponses": [
+        {
+          "id": 169,
+          "texte": "L'album le plus vendu de tous les temps",
+          "est_correcte": 1
+        },
+        {
+          "id": 170,
+          "texte": "Le single le plus téléchargé",
+          "est_correcte": 0
+        },
+        {
+          "id": 171,
+          "texte": "Le clip le plus diffusé",
+          "est_correcte": 0
+        },
+        {
+          "id": 172,
+          "texte": "La tournée la plus rentable",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "sujet_id": 5,
+      "question": "Quel est le surnom de Michael Jackson ?",
+      "explication": "Michael Jackson fut surnommé « le Roi de la Pop » (King of Pop) en raison de son influence mondiale sur la musique populaire.",
+      "ordre": 44,
+      "reponses": [
+        {
+          "id": 173,
+          "texte": "Le Roi de la Pop",
+          "est_correcte": 1
+        },
+        {
+          "id": 174,
+          "texte": "Le Roi du Rock",
+          "est_correcte": 0
+        },
+        {
+          "id": 175,
+          "texte": "Le Père de la Soul",
+          "est_correcte": 0
+        },
+        {
+          "id": 176,
+          "texte": "Le Prince du Funk",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "sujet_id": 5,
+      "question": "Quel pas de danse emblématique Michael Jackson a popularisé en 1983 lors de l'émission « Motown 25 » en interprétant « Billie Jean » ?",
+      "explication": "Le moonwalk, pas de glissement donnant l'illusion de marcher vers l'avant en reculant, fut popularisé par Jackson lors du spécial Motown 25 en mars 1983.",
+      "ordre": 45,
+      "reponses": [
+        {
+          "id": 177,
+          "texte": "Le moonwalk",
+          "est_correcte": 1
+        },
+        {
+          "id": 178,
+          "texte": "Le running man",
+          "est_correcte": 0
+        },
+        {
+          "id": 179,
+          "texte": "Le breakdance",
+          "est_correcte": 0
+        },
+        {
+          "id": 180,
+          "texte": "Le macarena",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "sujet_id": 5,
+      "question": "Comment s'appelait le ranch de Michael Jackson en Californie ?",
+      "explication": "Michael Jackson nomma son ranch « Neverland », en référence au pays de Peter Pan.",
+      "ordre": 46,
+      "reponses": [
+        {
+          "id": 181,
+          "texte": "Neverland",
+          "est_correcte": 1
+        },
+        {
+          "id": 182,
+          "texte": "Graceland",
+          "est_correcte": 0
+        },
+        {
+          "id": 183,
+          "texte": "Paisley Park",
+          "est_correcte": 0
+        },
+        {
+          "id": 184,
+          "texte": "Xanadu",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "sujet_id": 5,
+      "question": "Quelle chanson caritative de 1985, coécrite par Michael Jackson et Lionel Richie, a réuni les plus grandes stars américaines ?",
+      "explication": "« We Are the World », coécrit par Jackson et Lionel Richie, fut enregistré par le collectif USA for Africa pour lutter contre la famine en Éthiopie.",
+      "ordre": 47,
+      "reponses": [
+        {
+          "id": 185,
+          "texte": "We Are the World",
+          "est_correcte": 1
+        },
+        {
+          "id": 186,
+          "texte": "Do They Know It's Christmas?",
+          "est_correcte": 0
+        },
+        {
+          "id": 187,
+          "texte": "Heal the World",
+          "est_correcte": 0
+        },
+        {
+          "id": 188,
+          "texte": "Man in the Mirror",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "sujet_id": 5,
+      "question": "Quel album de 1979, produit par Quincy Jones, a marqué le lancement de la carrière solo adulte de Michael Jackson ?",
+      "explication": "« Off the Wall » (1979), premier album de Jackson avec Quincy Jones, contenait les tubes « Don't Stop 'Til You Get Enough » et « Rock with You ».",
+      "ordre": 48,
+      "reponses": [
+        {
+          "id": 189,
+          "texte": "Off the Wall",
+          "est_correcte": 1
+        },
+        {
+          "id": 190,
+          "texte": "Bad",
+          "est_correcte": 0
+        },
+        {
+          "id": 191,
+          "texte": "Dangerous",
+          "est_correcte": 0
+        },
+        {
+          "id": 192,
+          "texte": "Invincible",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "sujet_id": 5,
+      "question": "Qui a réalisé le clip de 14 minutes de la chanson « Thriller » ?",
+      "explication": "John Landis, réalisateur de « The Blues Brothers », a réalisé le court-métrage « Thriller » (1983), l'un des clips les plus célèbres de l'histoire.",
+      "ordre": 49,
+      "reponses": [
+        {
+          "id": 193,
+          "texte": "John Landis",
+          "est_correcte": 1
+        },
+        {
+          "id": 194,
+          "texte": "Steven Spielberg",
+          "est_correcte": 0
+        },
+        {
+          "id": 195,
+          "texte": "Spike Lee",
+          "est_correcte": 0
+        },
+        {
+          "id": 196,
+          "texte": "Michael Bay",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "sujet_id": 5,
+      "question": "À quelle date Michael Jackson est-il décédé ?",
+      "explication": "Michael Jackson est mort le 25 juin 2009 à Los Angeles, à l'âge de 50 ans, alors qu'il préparait sa tournée « This Is It ».",
+      "ordre": 50,
+      "reponses": [
+        {
+          "id": 197,
+          "texte": "Le 25 juin 2009",
+          "est_correcte": 1
+        },
+        {
+          "id": 198,
+          "texte": "Le 26 août 1977",
+          "est_correcte": 0
+        },
+        {
+          "id": 199,
+          "texte": "Le 8 décembre 1980",
+          "est_correcte": 0
+        },
+        {
+          "id": 200,
+          "texte": "Le 2 avril 2016",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "sujet_id": 6,
+      "question": "En quelle année est sorti le film « Inception » ?",
+      "explication": "« Inception » est sorti en salles en juillet 2010.",
+      "ordre": 51,
+      "reponses": [
+        {
+          "id": 201,
+          "texte": "2010",
+          "est_correcte": 1
+        },
+        {
+          "id": 202,
+          "texte": "2008",
+          "est_correcte": 0
+        },
+        {
+          "id": 203,
+          "texte": "2012",
+          "est_correcte": 0
+        },
+        {
+          "id": 204,
+          "texte": "2014",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "sujet_id": 6,
+      "question": "Qui a réalisé « Inception » ?",
+      "explication": "Christopher Nolan a écrit et réalisé « Inception ».",
+      "ordre": 52,
+      "reponses": [
+        {
+          "id": 205,
+          "texte": "Christopher Nolan",
+          "est_correcte": 1
+        },
+        {
+          "id": 206,
+          "texte": "Denis Villeneuve",
+          "est_correcte": 0
+        },
+        {
+          "id": 207,
+          "texte": "Ridley Scott",
+          "est_correcte": 0
+        },
+        {
+          "id": 208,
+          "texte": "Martin Scorsese",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "sujet_id": 6,
+      "question": "Quel acteur incarne Dom Cobb, le héros d'« Inception » ?",
+      "explication": "Leonardo DiCaprio joue Dom Cobb, un « extracteur » spécialisé dans le vol d'informations dans les rêves.",
+      "ordre": 53,
+      "reponses": [
+        {
+          "id": 209,
+          "texte": "Leonardo DiCaprio",
+          "est_correcte": 1
+        },
+        {
+          "id": 210,
+          "texte": "Tom Hardy",
+          "est_correcte": 0
+        },
+        {
+          "id": 211,
+          "texte": "Cillian Murphy",
+          "est_correcte": 0
+        },
+        {
+          "id": 212,
+          "texte": "Matt Damon",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "sujet_id": 6,
+      "question": "Quel est l'objectif central de la mission du film : extraire ou implanter une idée dans l'esprit d'une personne ?",
+      "explication": "Contrairement à l'extraction (vol d'idées), la mission de Cobb est une « inception » : implanter une idée dans le subconscient de Robert Fischer.",
+      "ordre": 54,
+      "reponses": [
+        {
+          "id": 213,
+          "texte": "Implanter une idée dans l'esprit de quelqu'un",
+          "est_correcte": 1
+        },
+        {
+          "id": 214,
+          "texte": "Extraire un secret d'un subconscient",
+          "est_correcte": 0
+        },
+        {
+          "id": 215,
+          "texte": "Effacer un souvenir traumatique",
+          "est_correcte": 0
+        },
+        {
+          "id": 216,
+          "texte": "Prendre le contrôle du corps d'une personne",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "sujet_id": 6,
+      "question": "Comment appelle-t-on l'objet personnel (celui de Cobb est une toupie) qui permet de savoir si l'on est dans un rêve ou dans la réalité ?",
+      "explication": "Le totem de Cobb est une toupie : dans un rêve, elle tourne sans jamais s'arrêter ; dans la réalité, elle finit par tomber.",
+      "ordre": 55,
+      "reponses": [
+        {
+          "id": 217,
+          "texte": "Un totem",
+          "est_correcte": 1
+        },
+        {
+          "id": 218,
+          "texte": "Un fétiche",
+          "est_correcte": 0
+        },
+        {
+          "id": 219,
+          "texte": "Un talisman",
+          "est_correcte": 0
+        },
+        {
+          "id": 220,
+          "texte": "Un jeton",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "sujet_id": 6,
+      "question": "Quel personnage, l'architecte des rêves, est interprété par Elliot Page ?",
+      "explication": "Ariadne, l'étudiante qui conçoit les niveaux de rêve, est interprétée par Elliot Page.",
+      "ordre": 56,
+      "reponses": [
+        {
+          "id": 221,
+          "texte": "Ariadne",
+          "est_correcte": 1
+        },
+        {
+          "id": 222,
+          "texte": "Mal",
+          "est_correcte": 0
+        },
+        {
+          "id": 223,
+          "texte": "Saito",
+          "est_correcte": 0
+        },
+        {
+          "id": 224,
+          "texte": "Nash",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "sujet_id": 6,
+      "question": "Quel compositeur a signé la musique d'« Inception », notamment le morceau « Time » ?",
+      "explication": "Hans Zimmer a composé la bande originale d'« Inception » ; « Time » est devenu l'un de ses morceaux les plus célèbres.",
+      "ordre": 57,
+      "reponses": [
+        {
+          "id": 225,
+          "texte": "Hans Zimmer",
+          "est_correcte": 1
+        },
+        {
+          "id": 226,
+          "texte": "Danny Elfman",
+          "est_correcte": 0
+        },
+        {
+          "id": 227,
+          "texte": "Ennio Morricone",
+          "est_correcte": 0
+        },
+        {
+          "id": 228,
+          "texte": "John Williams",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "sujet_id": 6,
+      "question": "Quelle chanson française d'Édith Piaf sert de signal de fin de mission dans le film ?",
+      "explication": "« Non, je ne regrette rien » d'Édith Piaf est diffusée pour annoncer aux rêveurs que la mission se termine.",
+      "ordre": 58,
+      "reponses": [
+        {
+          "id": 229,
+          "texte": "« Non, je ne regrette rien »",
+          "est_correcte": 1
+        },
+        {
+          "id": 230,
+          "texte": "« La Vie en rose »",
+          "est_correcte": 0
+        },
+        {
+          "id": 231,
+          "texte": "« Milord »",
+          "est_correcte": 0
+        },
+        {
+          "id": 232,
+          "texte": "« Hymne à l'amour »",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "sujet_id": 6,
+      "question": "Quel acteur joue Arthur, l'associé organisé de Cobb ?",
+      "explication": "Joseph Gordon-Levitt incarne Arthur, le point-man de l'équipe, notamment dans la scène antigravitationnelle de l'hôtel.",
+      "ordre": 59,
+      "reponses": [
+        {
+          "id": 233,
+          "texte": "Joseph Gordon-Levitt",
+          "est_correcte": 1
+        },
+        {
+          "id": 234,
+          "texte": "Tom Hardy",
+          "est_correcte": 0
+        },
+        {
+          "id": 235,
+          "texte": "Ken Watanabe",
+          "est_correcte": 0
+        },
+        {
+          "id": 236,
+          "texte": "Cillian Murphy",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "sujet_id": 6,
+      "question": "Comment se termine le film : la toupie de Cobb tombe-t-elle ou continue-t-elle de tourner à l'écran ?",
+      "explication": "La dernière image montre la toupie en train de tourner ; Nolan coupe au générique avant qu'on sache si elle tombe, laissant le spectateur décider.",
+      "ordre": 60,
+      "reponses": [
+        {
+          "id": 237,
+          "texte": "Sur une image ambiguë : la toupie tourne encore et le film coupe avant de savoir si elle tombe",
+          "est_correcte": 1
+        },
+        {
+          "id": 238,
+          "texte": "La toupie tombe clairement avant le générique",
+          "est_correcte": 0
+        },
+        {
+          "id": 239,
+          "texte": "Cobb se réveille dans un avion : tout n'était qu'un rêve",
+          "est_correcte": 0
+        },
+        {
+          "id": 240,
+          "texte": "Le film se termine sur le retour de Mal",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "sujet_id": 7,
+      "question": "Quel pharaon a fait construire la Grande Pyramide de Gizeh ?",
+      "explication": "La Grande Pyramide fut construite pour le pharaon Khéops (Khoufou), vers 2560 av. J.-C.",
+      "ordre": 61,
+      "reponses": [
+        {
+          "id": 241,
+          "texte": "Khéops (Khoufou)",
+          "est_correcte": 1
+        },
+        {
+          "id": 242,
+          "texte": "Khéphren (Khafre)",
+          "est_correcte": 0
+        },
+        {
+          "id": 243,
+          "texte": "Mykérinos (Menkaure)",
+          "est_correcte": 0
+        },
+        {
+          "id": 244,
+          "texte": "Toutankhamon",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "sujet_id": 7,
+      "question": "Quelle était la hauteur initiale de la Grande Pyramide ?",
+      "explication": "La Grande Pyramide mesurait à l'origine environ 146,6 mètres ; elle culmine aujourd'hui à environ 138 mètres, son parement ayant disparu.",
+      "ordre": 62,
+      "reponses": [
+        {
+          "id": 245,
+          "texte": "Environ 146 mètres",
+          "est_correcte": 1
+        },
+        {
+          "id": 246,
+          "texte": "Environ 96 mètres",
+          "est_correcte": 0
+        },
+        {
+          "id": 247,
+          "texte": "Environ 230 mètres",
+          "est_correcte": 0
+        },
+        {
+          "id": 248,
+          "texte": "Environ 53 mètres",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "sujet_id": 7,
+      "question": "Quelle est la seule des sept merveilles du monde antique encore existante aujourd'hui ?",
+      "explication": "Sur les sept merveilles de l'Antiquité, seule la Grande Pyramide subsiste.",
+      "ordre": 63,
+      "reponses": [
+        {
+          "id": 249,
+          "texte": "La Grande Pyramide de Gizeh",
+          "est_correcte": 1
+        },
+        {
+          "id": 250,
+          "texte": "Le phare d'Alexandrie",
+          "est_correcte": 0
+        },
+        {
+          "id": 251,
+          "texte": "Les jardins suspendus de Babylone",
+          "est_correcte": 0
+        },
+        {
+          "id": 252,
+          "texte": "Le colosse de Rhodes",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "sujet_id": 7,
+      "question": "Quels sont les noms des deux autres grandes pyramides du site de Gizeh ?",
+      "explication": "Le complexe de Gizeh comprend les pyramides de Khéops, de son fils Khéphren et de son petit-fils Mykérinos.",
+      "ordre": 64,
+      "reponses": [
+        {
+          "id": 253,
+          "texte": "Khéphren et Mykérinos",
+          "est_correcte": 1
+        },
+        {
+          "id": 254,
+          "texte": "Toutankhamon et Ramsès II",
+          "est_correcte": 0
+        },
+        {
+          "id": 255,
+          "texte": "Snéfrou et Hatchepsout",
+          "est_correcte": 0
+        },
+        {
+          "id": 256,
+          "texte": "Akhenaton et Néfertiti",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "sujet_id": 7,
+      "question": "Quelle créature mythique à corps de lion et tête humaine garde le site de Gizeh ?",
+      "explication": "Le Grand Sphinx de Gizeh, taillé dans la roche, a un corps de lion couché et une tête humaine.",
+      "ordre": 65,
+      "reponses": [
+        {
+          "id": 257,
+          "texte": "Le Sphinx",
+          "est_correcte": 1
+        },
+        {
+          "id": 258,
+          "texte": "La chimère",
+          "est_correcte": 0
+        },
+        {
+          "id": 259,
+          "texte": "Le griffon",
+          "est_correcte": 0
+        },
+        {
+          "id": 260,
+          "texte": "Le lion de Némée",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "sujet_id": 7,
+      "question": "À quelle dynastie égyptienne remonte la construction des pyramides de Gizeh ?",
+      "explication": "Les trois grandes pyramides furent érigées durant la IVe dynastie de l'Ancien Empire, vers 2600-2500 av. J.-C.",
+      "ordre": 66,
+      "reponses": [
+        {
+          "id": 261,
+          "texte": "La IVe dynastie (Ancien Empire)",
+          "est_correcte": 1
+        },
+        {
+          "id": 262,
+          "texte": "La Ière dynastie",
+          "est_correcte": 0
+        },
+        {
+          "id": 263,
+          "texte": "La XVIIIe dynastie (Nouvel Empire)",
+          "est_correcte": 0
+        },
+        {
+          "id": 264,
+          "texte": "La XXVe dynastie",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "sujet_id": 7,
+      "question": "Quel matériau principal, extrait de carrières locales, constitue le gros œuvre de la Grande Pyramide ?",
+      "explication": "La Grande Pyramide est faite de blocs de calcaire locaux ; les chambres intérieures, elles, sont en granit d'Assouan.",
+      "ordre": 67,
+      "reponses": [
+        {
+          "id": 265,
+          "texte": "Le calcaire",
+          "est_correcte": 1
+        },
+        {
+          "id": 266,
+          "texte": "Le granit",
+          "est_correcte": 0
+        },
+        {
+          "id": 267,
+          "texte": "Le marbre",
+          "est_correcte": 0
+        },
+        {
+          "id": 268,
+          "texte": "Le grès",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "sujet_id": 7,
+      "question": "Comment appelle-t-on la chambre la plus haute de la Grande Pyramide, taillée dans du granit ?",
+      "explication": "La chambre du roi, située au cœur de la pyramide, est construite en blocs de granit et devait abriter le sarcophage du pharaon.",
+      "ordre": 68,
+      "reponses": [
+        {
+          "id": 269,
+          "texte": "La chambre du roi",
+          "est_correcte": 1
+        },
+        {
+          "id": 270,
+          "texte": "La chambre de la reine",
+          "est_correcte": 0
+        },
+        {
+          "id": 271,
+          "texte": "La grande galerie",
+          "est_correcte": 0
+        },
+        {
+          "id": 272,
+          "texte": "La chambre souterraine",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "sujet_id": 7,
+      "question": "Devant quelle grande ville égyptienne moderne le site de Gizeh se trouve-t-il ?",
+      "explication": "Le plateau de Gizeh se trouve aujourd'hui dans l'agglomération du Caire.",
+      "ordre": 69,
+      "reponses": [
+        {
+          "id": 273,
+          "texte": "Le Caire",
+          "est_correcte": 1
+        },
+        {
+          "id": 274,
+          "texte": "Alexandrie",
+          "est_correcte": 0
+        },
+        {
+          "id": 275,
+          "texte": "Louxor",
+          "est_correcte": 0
+        },
+        {
+          "id": 276,
+          "texte": "Assouan",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "sujet_id": 7,
+      "question": "Quel objet funéraire était censé permettre au défunt de naviguer dans l'au-delà avec le dieu soleil Râ ?",
+      "explication": "Des barques solaires rituelles furent enterrées près de la Grande Pyramide ; celle découverte en 1954 est exposée au musée de la barque de Khéops.",
+      "ordre": 70,
+      "reponses": [
+        {
+          "id": 277,
+          "texte": "La barque solaire",
+          "est_correcte": 1
+        },
+        {
+          "id": 278,
+          "texte": "Le char funéraire",
+          "est_correcte": 0
+        },
+        {
+          "id": 279,
+          "texte": "Le navire de guerre",
+          "est_correcte": 0
+        },
+        {
+          "id": 280,
+          "texte": "La pirogue sacrée",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "sujet_id": 8,
+      "question": "Quand ont eu lieu les Jeux Olympiques de Paris 2024 ?",
+      "explication": "Les JO de Paris 2024 se sont déroulés du 26 juillet au 11 août 2024.",
+      "ordre": 71,
+      "reponses": [
+        {
+          "id": 281,
+          "texte": "Du 26 juillet au 11 août 2024",
+          "est_correcte": 1
+        },
+        {
+          "id": 282,
+          "texte": "Du 26 juillet au 11 août 2023",
+          "est_correcte": 0
+        },
+        {
+          "id": 283,
+          "texte": "Du 12 août au 28 septembre 2024",
+          "est_correcte": 0
+        },
+        {
+          "id": 284,
+          "texte": "Du 4 février au 20 février 2024",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "sujet_id": 8,
+      "question": "Pour quelle fois Paris a-t-elle accueilli les Jeux Olympiques d'été en 2024 ?",
+      "explication": "Paris a accueilli les Jeux en 1900, 1924 et 2024, exactement cent ans après ses derniers JO.",
+      "ordre": 72,
+      "reponses": [
+        {
+          "id": 285,
+          "texte": "La troisième fois",
+          "est_correcte": 1
+        },
+        {
+          "id": 286,
+          "texte": "La deuxième fois",
+          "est_correcte": 0
+        },
+        {
+          "id": 287,
+          "texte": "La quatrième fois",
+          "est_correcte": 0
+        },
+        {
+          "id": 288,
+          "texte": "La cinquième fois",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "sujet_id": 8,
+      "question": "Quel sport a fait sa première apparition olympique à Paris 2024 ?",
+      "explication": "Le breaking a disputé sa première compétition olympique à Paris 2024, place de la Concorde ; l'escalade, le surf et le karaté avaient débuté à Tokyo en 2021.",
+      "ordre": 73,
+      "reponses": [
+        {
+          "id": 289,
+          "texte": "Le breaking (breakdance)",
+          "est_correcte": 1
+        },
+        {
+          "id": 290,
+          "texte": "L'escalade",
+          "est_correcte": 0
+        },
+        {
+          "id": 291,
+          "texte": "Le surf",
+          "est_correcte": 0
+        },
+        {
+          "id": 292,
+          "texte": "Le karaté",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "sujet_id": 8,
+      "question": "Où s'est déroulée la cérémonie d'ouverture de Paris 2024, une première dans l'histoire des JO ?",
+      "explication": "Pour la première fois, la cérémonie d'ouverture n'a pas eu lieu dans un stade mais sur la Seine, avec un défilé de bateaux.",
+      "ordre": 74,
+      "reponses": [
+        {
+          "id": 293,
+          "texte": "Sur la Seine, hors d'un stade",
+          "est_correcte": 1
+        },
+        {
+          "id": 294,
+          "texte": "Au Stade de France",
+          "est_correcte": 0
+        },
+        {
+          "id": 295,
+          "texte": "Sur les Champs-Élysées",
+          "est_correcte": 0
+        },
+        {
+          "id": 296,
+          "texte": "Au Trocadéro",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "sujet_id": 8,
+      "question": "Quel élément de la tour Eiffel a été intégré dans chaque médaille de Paris 2024 ?",
+      "explication": "Chaque médaille de Paris 2024 contient un morceau de fer original de la tour Eiffel, taillé en hexagone.",
+      "ordre": 75,
+      "reponses": [
+        {
+          "id": 297,
+          "texte": "Un morceau de fer de la tour Eiffel",
+          "est_correcte": 1
+        },
+        {
+          "id": 298,
+          "texte": "Un fragment de béton du Stade de France",
+          "est_correcte": 0
+        },
+        {
+          "id": 299,
+          "texte": "Une pièce de monnaie ancienne",
+          "est_correcte": 0
+        },
+        {
+          "id": 300,
+          "texte": "Du bois de la Sainte-Chapelle",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "sujet_id": 8,
+      "question": "Comment s'appelaient les mascottes de Paris 2024 ?",
+      "explication": "Les mascottes étaient les Phryges, des bonnets phrygiens, symboles de liberté.",
+      "ordre": 76,
+      "reponses": [
+        {
+          "id": 301,
+          "texte": "Les Phryges",
+          "est_correcte": 1
+        },
+        {
+          "id": 302,
+          "texte": "Les Coqs",
+          "est_correcte": 0
+        },
+        {
+          "id": 303,
+          "texte": "Les Tricolores",
+          "est_correcte": 0
+        },
+        {
+          "id": 304,
+          "texte": "Les Mariannes",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "sujet_id": 8,
+      "question": "Quel nageur français a remporté quatre médailles d'or individuelles à Paris 2024 ?",
+      "explication": "Léon Marchand a gagné quatre titres olympiques individuels en natation à Paris 2024.",
+      "ordre": 77,
+      "reponses": [
+        {
+          "id": 305,
+          "texte": "Léon Marchand",
+          "est_correcte": 1
+        },
+        {
+          "id": 306,
+          "texte": "Florent Manaudou",
+          "est_correcte": 0
+        },
+        {
+          "id": 307,
+          "texte": "Camille Lacourt",
+          "est_correcte": 0
+        },
+        {
+          "id": 308,
+          "texte": "David Popovici",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "sujet_id": 8,
+      "question": "Combien de comités nationaux ont participé aux JO de Paris 2024 ?",
+      "explication": "206 comités nationaux olympiques ont envoyé des athlètes à Paris, auxquels s'ajoutait une équipe de réfugiés.",
+      "ordre": 78,
+      "reponses": [
+        {
+          "id": 309,
+          "texte": "206",
+          "est_correcte": 1
+        },
+        {
+          "id": 310,
+          "texte": "193",
+          "est_correcte": 0
+        },
+        {
+          "id": 311,
+          "texte": "245",
+          "est_correcte": 0
+        },
+        {
+          "id": 312,
+          "texte": "180",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "sujet_id": 8,
+      "question": "Dans quel fleuve les épreuves de natation en eau libre et de triathlon ont-elles eu lieu à Paris 2024 ?",
+      "explication": "Le triathlon et le marathon de natation se sont déroulés dans la Seine, assainie pour l'occasion.",
+      "ordre": 79,
+      "reponses": [
+        {
+          "id": 313,
+          "texte": "La Seine",
+          "est_correcte": 1
+        },
+        {
+          "id": 314,
+          "texte": "La Marne",
+          "est_correcte": 0
+        },
+        {
+          "id": 315,
+          "texte": "Le canal Saint-Martin",
+          "est_correcte": 0
+        },
+        {
+          "id": 316,
+          "texte": "La Loire",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "sujet_id": 8,
+      "question": "Quel était le slogan officiel des JO de Paris 2024 ?",
+      "explication": "Le slogan « Ouvrons grand les Jeux » (Games Wide Open) illustrait la volonté de rendre les Jeux accessibles au plus grand nombre.",
+      "ordre": 80,
+      "reponses": [
+        {
+          "id": 317,
+          "texte": "« Ouvrons grand les Jeux »",
+          "est_correcte": 1
+        },
+        {
+          "id": 318,
+          "texte": "« Plus forts ensemble »",
+          "est_correcte": 0
+        },
+        {
+          "id": 319,
+          "texte": "« Citius, Altius, Fortius »",
+          "est_correcte": 0
+        },
+        {
+          "id": 320,
+          "texte": "« La ville lumière joue »",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "sujet_id": 9,
+      "question": "Dans quel pays et dans quelle ville Léonard de Vinci est-il né en 1452 ?",
+      "explication": "Léonard est né en 1452 à Vinci, petit bourg de Toscane près de Florence, d'où son nom « da Vinci » (« de Vinci »).",
+      "ordre": 81,
+      "reponses": [
+        {
+          "id": 321,
+          "texte": "Vinci, en Italie",
+          "est_correcte": 1
+        },
+        {
+          "id": 322,
+          "texte": "Florence, en Italie",
+          "est_correcte": 0
+        },
+        {
+          "id": 323,
+          "texte": "Milan, en Italie",
+          "est_correcte": 0
+        },
+        {
+          "id": 324,
+          "texte": "Amboise, en France",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "sujet_id": 9,
+      "question": "Quel est le tableau le plus célèbre de Léonard de Vinci, exposé au Louvre ?",
+      "explication": "La Joconde (Mona Lisa), portrait de Lisa Gherardini, est exposée au musée du Louvre à Paris.",
+      "ordre": 82,
+      "reponses": [
+        {
+          "id": 325,
+          "texte": "La Joconde",
+          "est_correcte": 1
+        },
+        {
+          "id": 326,
+          "texte": "La Cène",
+          "est_correcte": 0
+        },
+        {
+          "id": 327,
+          "texte": "L'Homme de Vitruve",
+          "est_correcte": 0
+        },
+        {
+          "id": 328,
+          "texte": "La Dame à l'hermine",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "sujet_id": 9,
+      "question": "Quelle peinture murale de Léonard représente le dernier repas du Christ avec ses apôtres ?",
+      "explication": "« La Cène » (vers 1495-1498) est peinte pour le réfectoire du couvent Santa Maria delle Grazie à Milan.",
+      "ordre": 83,
+      "reponses": [
+        {
+          "id": 329,
+          "texte": "La Cène",
+          "est_correcte": 1
+        },
+        {
+          "id": 330,
+          "texte": "La Vierge aux rochers",
+          "est_correcte": 0
+        },
+        {
+          "id": 331,
+          "texte": "L'Adoration des mages",
+          "est_correcte": 0
+        },
+        {
+          "id": 332,
+          "texte": "La Sainte Anne",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "sujet_id": 9,
+      "question": "Quel dessin célèbre de Léonard illustre les proportions idéales du corps humain inscrit dans un cercle et un carré ?",
+      "explication": "« L'Homme de Vitruve » (vers 1490), d'après les proportions décrites par l'architecte romain Vitruve, symbolise l'harmonie entre l'homme et l'univers.",
+      "ordre": 84,
+      "reponses": [
+        {
+          "id": 333,
+          "texte": "L'Homme de Vitruve",
+          "est_correcte": 1
+        },
+        {
+          "id": 334,
+          "texte": "L'Autoportrait",
+          "est_correcte": 0
+        },
+        {
+          "id": 335,
+          "texte": "Léda et le cygne",
+          "est_correcte": 0
+        },
+        {
+          "id": 336,
+          "texte": "L'Annonciation",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "sujet_id": 9,
+      "question": "Quelle particularité ont les notes manuscrites de Léonard de Vinci ?",
+      "explication": "Léonard écrivait de droite à gauche, en écriture spéculaire, lisible seulement en miroir.",
+      "ordre": 85,
+      "reponses": [
+        {
+          "id": 337,
+          "texte": "Elles sont écrites en écriture inversée (en miroir)",
+          "est_correcte": 1
+        },
+        {
+          "id": 338,
+          "texte": "Elles sont écrites en latin classique",
+          "est_correcte": 0
+        },
+        {
+          "id": 339,
+          "texte": "Elles sont écrites à l'encre rouge",
+          "est_correcte": 0
+        },
+        {
+          "id": 340,
+          "texte": "Elles sont rédigées en vers",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "sujet_id": 9,
+      "question": "Quel roi de France a accueilli Léonard de Vinci à la fin de sa vie et le logea au Clos Lucé ?",
+      "explication": "François Ier, grand admirateur de Léonard, l'installa au Clos Lucé à Amboise, où l'artiste mourut en 1519.",
+      "ordre": 86,
+      "reponses": [
+        {
+          "id": 341,
+          "texte": "François Ier",
+          "est_correcte": 1
+        },
+        {
+          "id": 342,
+          "texte": "Louis XIV",
+          "est_correcte": 0
+        },
+        {
+          "id": 343,
+          "texte": "Henri IV",
+          "est_correcte": 0
+        },
+        {
+          "id": 344,
+          "texte": "Charles VIII",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "sujet_id": 9,
+      "question": "Quel concept volant dessiné par Léonard est considéré comme l'ancêtre de l'hélicoptère ?",
+      "explication": "La « vis aérienne », dessinée vers 1489, était une hélice spiralée en toile qui devait s'élever en tournant, préfigurant l'hélicoptère.",
+      "ordre": 87,
+      "reponses": [
+        {
+          "id": 345,
+          "texte": "La vis aérienne",
+          "est_correcte": 1
+        },
+        {
+          "id": 346,
+          "texte": "Le parachute",
+          "est_correcte": 0
+        },
+        {
+          "id": 347,
+          "texte": "L'ornithoptère",
+          "est_correcte": 0
+        },
+        {
+          "id": 348,
+          "texte": "Le char volant",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "sujet_id": 9,
+      "question": "Quel tableau de Léonard, vendu aux enchères en 2017 pour environ 450 millions de dollars, est devenu l'œuvre d'art la plus chère jamais vendue ?",
+      "explication": "« Salvator Mundi », attribué à Léonard, a été adjugé 450,3 millions de dollars chez Christie's en novembre 2017, un record absolu.",
+      "ordre": 88,
+      "reponses": [
+        {
+          "id": 349,
+          "texte": "Salvator Mundi",
+          "est_correcte": 1
+        },
+        {
+          "id": 350,
+          "texte": "La Belle Ferronnière",
+          "est_correcte": 0
+        },
+        {
+          "id": 351,
+          "texte": "Saint Jean-Baptiste",
+          "est_correcte": 0
+        },
+        {
+          "id": 352,
+          "texte": "La Madone aux fuseaux",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "sujet_id": 9,
+      "question": "En quelle année Léonard de Vinci est-il mort ?",
+      "explication": "Léonard de Vinci est mort le 2 mai 1519 à Amboise, en France, à l'âge de 67 ans.",
+      "ordre": 89,
+      "reponses": [
+        {
+          "id": 353,
+          "texte": "1519",
+          "est_correcte": 1
+        },
+        {
+          "id": 354,
+          "texte": "1498",
+          "est_correcte": 0
+        },
+        {
+          "id": 355,
+          "texte": "1503",
+          "est_correcte": 0
+        },
+        {
+          "id": 356,
+          "texte": "1527",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "sujet_id": 9,
+      "question": "À part la peinture, citez deux domaines scientifiques ou techniques dans lesquels Léonard de Vinci a travaillé.",
+      "explication": "Léonard fut anatomiste (dissections, dessins du corps humain), ingénieur militaire, architecte et précurseur de l'aéronautique, entre autres.",
+      "ordre": 90,
+      "reponses": [
+        {
+          "id": 357,
+          "texte": "L'anatomie et l'ingénierie",
+          "est_correcte": 1
+        },
+        {
+          "id": 358,
+          "texte": "Le droit et la théologie",
+          "est_correcte": 0
+        },
+        {
+          "id": 359,
+          "texte": "La monnaie et la finance",
+          "est_correcte": 0
+        },
+        {
+          "id": 360,
+          "texte": "L'escrime et l'équitation",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "sujet_id": 10,
+      "question": "Quel est le surnom historique de la République de Venise ?",
+      "explication": "Venise était surnommée « la Sérénissime » (Serenissima Repubblica di Venezia), en référence à sa forme de gouvernement aristocratique et pacifique.",
+      "ordre": 91,
+      "reponses": [
+        {
+          "id": 361,
+          "texte": "La Sérénissime",
+          "est_correcte": 1
+        },
+        {
+          "id": 362,
+          "texte": "La Ténébreuse",
+          "est_correcte": 0
+        },
+        {
+          "id": 363,
+          "texte": "La Magnifique",
+          "est_correcte": 0
+        },
+        {
+          "id": 364,
+          "texte": "L'Invincible",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "sujet_id": 10,
+      "question": "Sur quel environnement géographique particulier la ville de Venise est-elle construite ?",
+      "explication": "Venise est bâtie sur plus d'une centaine d'îles au milieu d'une lagune, séparée de l'Adriatique par un cordon littoral.",
+      "ordre": 92,
+      "reponses": [
+        {
+          "id": 365,
+          "texte": "Une lagune",
+          "est_correcte": 1
+        },
+        {
+          "id": 366,
+          "texte": "Une rivière",
+          "est_correcte": 0
+        },
+        {
+          "id": 367,
+          "texte": "Un delta fluvial",
+          "est_correcte": 0
+        },
+        {
+          "id": 368,
+          "texte": "Une baie profonde",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "sujet_id": 10,
+      "question": "Quel est le nom du grand canal principal qui traverse Venise en forme de S ?",
+      "explication": "Le Grand Canal (Canal Grande), long d'environ 4 km, traverse la ville en S inversé.",
+      "ordre": 93,
+      "reponses": [
+        {
+          "id": 369,
+          "texte": "Le Grand Canal",
+          "est_correcte": 1
+        },
+        {
+          "id": 370,
+          "texte": "Le canal de la Giudecca",
+          "est_correcte": 0
+        },
+        {
+          "id": 371,
+          "texte": "Le rio de Cannaregio",
+          "est_correcte": 0
+        },
+        {
+          "id": 372,
+          "texte": "Le canal de Trastevere",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "sujet_id": 10,
+      "question": "Quel est le nom du pont le plus célèbre de Venise, enjambant le Grand Canal près du marché ?",
+      "explication": "Le pont du Rialto, en pierre, achevé en 1591, est le plus ancien et le plus célèbre des quatre ponts sur le Grand Canal.",
+      "ordre": 94,
+      "reponses": [
+        {
+          "id": 373,
+          "texte": "Le pont du Rialto",
+          "est_correcte": 1
+        },
+        {
+          "id": 374,
+          "texte": "Le pont des Soupirs",
+          "est_correcte": 0
+        },
+        {
+          "id": 375,
+          "texte": "Le pont de la Liberté",
+          "est_correcte": 0
+        },
+        {
+          "id": 376,
+          "texte": "Le pont degli Scalzi",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "sujet_id": 10,
+      "question": "Quelle célèbre place de Venise abrite la basilique Saint-Marc et le palais des Doges ?",
+      "explication": "La place Saint-Marc (Piazza San Marco), surnommée « le salon de l'Europe » par Napoléon, est le cœur politique et religieux de la ville.",
+      "ordre": 95,
+      "reponses": [
+        {
+          "id": 377,
+          "texte": "La place Saint-Marc",
+          "est_correcte": 1
+        },
+        {
+          "id": 378,
+          "texte": "La place Santa Margherita",
+          "est_correcte": 0
+        },
+        {
+          "id": 379,
+          "texte": "Le campo dei Mori",
+          "est_correcte": 0
+        },
+        {
+          "id": 380,
+          "texte": "La place de la République",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "sujet_id": 10,
+      "question": "Quel événement annuel vénitien est célèbre pour ses masques et ses costumes élaborés ?",
+      "explication": "Le Carnaval de Venise, dont les origines remontent au Moyen Âge, est célèbre pour ses masques traditionnels comme la bauta.",
+      "ordre": 96,
+      "reponses": [
+        {
+          "id": 381,
+          "texte": "Le Carnaval de Venise",
+          "est_correcte": 1
+        },
+        {
+          "id": 382,
+          "texte": "La Festa del Redentore",
+          "est_correcte": 0
+        },
+        {
+          "id": 383,
+          "texte": "La Regata Storica",
+          "est_correcte": 0
+        },
+        {
+          "id": 384,
+          "texte": "La Festa della Sensa",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "sujet_id": 10,
+      "question": "Comment appelle-t-on le phénomène de crue qui inonde régulièrement la ville de Venise ?",
+      "explication": "L'« acqua alta » est une marée exceptionnellement haute qui submerge la ville ; le système MOSE a été conçu pour la protéger.",
+      "ordre": 97,
+      "reponses": [
+        {
+          "id": 385,
+          "texte": "L'acqua alta",
+          "est_correcte": 1
+        },
+        {
+          "id": 386,
+          "texte": "La marea nera",
+          "est_correcte": 0
+        },
+        {
+          "id": 387,
+          "texte": "Il velo d'acqua",
+          "est_correcte": 0
+        },
+        {
+          "id": 388,
+          "texte": "La piena del Po",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "sujet_id": 10,
+      "question": "Quel compositeur baroque vénitien est célèbre pour « Les Quatre Saisons » ?",
+      "explication": "Antonio Vivaldi (1678-1741), né à Venise, composa « Les Quatre Saisons » et enseigna à l'Ospedale della Pietà.",
+      "ordre": 98,
+      "reponses": [
+        {
+          "id": 389,
+          "texte": "Antonio Vivaldi",
+          "est_correcte": 1
+        },
+        {
+          "id": 390,
+          "texte": "Claudio Monteverdi",
+          "est_correcte": 0
+        },
+        {
+          "id": 391,
+          "texte": "Johann Sebastian Bach",
+          "est_correcte": 0
+        },
+        {
+          "id": 392,
+          "texte": "Wolfgang Amadeus Mozart",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "sujet_id": 10,
+      "question": "Quel festival de cinéma de renommée mondiale se tient chaque année à Venise ?",
+      "explication": "La Mostra de Venise, créée en 1932, est le plus ancien festival de cinéma du monde ; il décerne le Lion d'or.",
+      "ordre": 99,
+      "reponses": [
+        {
+          "id": 393,
+          "texte": "La Mostra de Venise",
+          "est_correcte": 1
+        },
+        {
+          "id": 394,
+          "texte": "La Biennale d'art contemporain",
+          "est_correcte": 0
+        },
+        {
+          "id": 395,
+          "texte": "Le festival de Cannes",
+          "est_correcte": 0
+        },
+        {
+          "id": 396,
+          "texte": "La Berlinale",
+          "est_correcte": 0
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "sujet_id": 10,
+      "question": "Quel mode de transport emblématique, une barque à rame noire, est le symbole de Venise ?",
+      "explication": "La gondole, barque noire à fond plat manœuvrée à la rame par un gondolier, est le symbole de Venise depuis des siècles.",
+      "ordre": 100,
+      "reponses": [
+        {
+          "id": 397,
+          "texte": "La gondole",
+          "est_correcte": 1
+        },
+        {
+          "id": 398,
+          "texte": "Le vaporetto",
+          "est_correcte": 0
+        },
+        {
+          "id": 399,
+          "texte": "La barca del Lido",
+          "est_correcte": 0
+        },
+        {
+          "id": 400,
+          "texte": "La peota",
+          "est_correcte": 0
+        }
+      ]
+    }
+  ]
+}

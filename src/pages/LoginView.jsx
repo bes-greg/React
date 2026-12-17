@@ -1,14 +1,14 @@
 import { useState } from "react";
-import { api } from "../api/client";
+import { api } from "../services/client";
 
 export default function LoginView({ onLoggedIn }) {
-  const [identifier, setIdentifier] = useState(""); 
+  const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
   async function handleSubmit(e) {
-    e.preventDefault(); 
+    e.preventDefault();
     setError("");
 
     if (!identifier.trim() || !password) {

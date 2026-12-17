@@ -1,15 +1,15 @@
 import { useState } from "react";
-import { api } from "../api/client";
+import { api } from "../services/client";
 
 export default function RegisterView({ onRegistered }) {
-  const [identifier, setIdentifier] = useState(""); 
+  const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
   const [pseudo, setPseudo] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
   async function handleSubmit(e) {
-    e.preventDefault(); 
+    e.preventDefault();
     setError("");
 
     if (!identifier.trim() || !password) {
@@ -53,7 +53,6 @@ export default function RegisterView({ onRegistered }) {
           autoComplete="nickname"
         />
       </div>
-
 
       <div>
         <label htmlFor="password">Mot de passe</label>
