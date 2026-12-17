@@ -8,3 +8,6 @@ Elements faits :
 - Système de tirage au sort
 - Compteur de 10 minutes.
 
+Elements qu'il reste à faire : 
+- Quiz
+- Historique
