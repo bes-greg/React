@@ -1,23 +1,35 @@
 <?php
-require_once 'db.php';
+require_once __DIR__ . '/storage.php';
 
-$data = json_decode(file_get_contents('php://input'), true);
+$data = apiRequestData();
 
-$email = $data['email'] ?? "";
-$password = $data['password'] ?? "";
+$email = is_string($data['email'] ?? null) ? strtolower(trim($data['email'])) : '';
+$password = is_string($data['password'] ?? null) ? $data['password'] : '';
 
-$stmt = $pdo->prepare("SELECT * FROM users WHERE email = :email");
-$stmt->execute([':email' => $email]);
-$user = $stmt->fetch();
-
-if (!empty($user) && password_verify($password, $user['password'])) {
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}    unset($user['password']);
-    $_SESSION['user'] = $user;
-    echo json_encode(['user' => $_SESSION['user']]);
-} else {
-    echo json_encode(['user' => null]);
+if (!filter_var($email, FILTER_VALIDATE_EMAIL) || $password === '') {
+    apiRespond(['error' => 'Email ou mot de passe invalide.'], 400);
 }
 
-?>
+$user = apiWithPrivateData(function (array &$privateData) use ($email, $password): ?array {
+    foreach ($privateData['users'] as $candidate) {
+        if (
+            is_array($candidate)
+            && is_string($candidate['email'] ?? null)
+            && strcasecmp($candidate['email'], $email) === 0
+            && is_string($candidate['password'] ?? null)
+            && password_verify($password, $candidate['password'])
+        ) {
+            unset($candidate['password']);
+            return $candidate;
+        }
+    }
+
+    return null;
+});
+
+if ($user === null) {
+    apiRespond(['error' => 'Email ou mot de passe incorrect.'], 401);
+}
+
+$_SESSION['user'] = $user;
+apiRespond(['user' => $user]);
